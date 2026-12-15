@@ -14,7 +14,7 @@
 
 <img src="assets/sections/about.svg" alt="About Me" width="100%">
 
-I am a Master's student in Computer Science at the **University of Missouri** (August 2025 to May 2027) with a **3.950 GPA**. I build machine learning and computer vision systems in Python, plus the APIs and interfaces that make them usable. My background covers research at Vellore Institute of Technology, full stack web development, and applied work at Mizzou's PAAL Lab on AI-powered agricultural monitoring.
+I am a Computer Science graduate student at the **University of Missouri**, working toward an M.S. from August 2025 to May 2027 (expected) with a **3.95 GPA**. My graduate coursework covers machine learning, data mining, information retrieval and digital image processing, and I put it to use by building and testing projects end to end. At the Trulaske College of Business, I serve as a Graduate Teaching Assistant for Business Finance and Business Communication. At Mizzou I have also gained hands-on experience in applied AI, research and software development, including time in the PAAL Lab. Before graduate school, I was a Research Assistant at Vellore Institute of Technology and a Web Developer Intern at Ethnus.
 
 <table>
   <tr>
