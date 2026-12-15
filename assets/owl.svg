@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340" role="img" aria-label="Illustration of a night owl wearing a graduation cap, perched on a branch under the moon">
+  <title>Night owl in a graduation cap</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081226"/>
+      <stop offset="1" stop-color="#12337a"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dbeafe" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#dbeafe" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="crescent">
+      <rect width="360" height="340" fill="#ffffff"/>
+      <circle cx="302" cy="56" r="30" fill="#000000"/>
+    </mask>
+    <clipPath id="eyeL"><circle cx="146" cy="136" r="22"/></clipPath>
+    <clipPath id="eyeR"><circle cx="214" cy="136" r="22"/></clipPath>
+    <clipPath id="frame"><rect width="360" height="340" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .twinkle { animation: tw 2.8s ease-in-out infinite; }
+    .t2 { animation-delay: .7s; } .t3 { animation-delay: 1.4s; } .t4 { animation-delay: 2.1s; }
+    .bob { animation: bob 4s ease-in-out infinite; }
+    .lid { transform-box: fill-box; transform-origin: top; animation: blink 6s infinite; transform: scaleY(0); }
+    @keyframes tw { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    @keyframes blink { 0%,90%,100% { transform: scaleY(0); } 94% { transform: scaleY(1); } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="360" height="340" fill="url(#sky)"/>
+    <circle cx="290" cy="64" r="70" fill="url(#glow)"/>
+    <circle cx="290" cy="64" r="32" fill="#e8f1ff" mask="url(#crescent)"/>
+    <g fill="#ffffff">
+      <circle class="twinkle" cx="40" cy="48" r="2.4"/>
+      <circle class="twinkle t2" cx="86" cy="104" r="1.8"/>
+      <circle class="twinkle t3" cx="232" cy="38" r="2.2"/>
+      <circle class="twinkle t4" cx="330" cy="150" r="1.8"/>
+      <circle class="twinkle t2" cx="28" cy="190" r="1.8"/>
+      <circle class="twinkle t3" cx="318" cy="228" r="2.2"/>
+      <circle class="twinkle" cx="64" cy="252" r="1.6"/>
+    </g>
+    <rect x="30" y="284" width="300" height="16" rx="8" fill="#2b3a5c"/>
+    <rect x="30" y="284" width="300" height="5" rx="2.5" fill="#3b4f7a"/>
+    <path d="M300 286 q26 -22 40 -4 q-16 14 -40 4 z" fill="#2563eb" opacity="0.55"/>
+    <path d="M44 286 q-22 -20 -34 -2 q14 14 34 2 z" fill="#2563eb" opacity="0.55"/>
+    <g class="bob">
+      <path d="M104 176 Q64 226 110 282 Q136 246 132 196 Z" fill="#1e3a8a"/>
+      <path d="M256 176 Q296 226 250 282 Q224 246 228 196 Z" fill="#1e3a8a"/>
+      <ellipse cx="180" cy="206" rx="84" ry="80" fill="url(#body)"/>
+      <ellipse cx="180" cy="136" rx="78" ry="68" fill="url(#body)"/>
+      <ellipse cx="180" cy="228" rx="50" ry="52" fill="#bfdbfe"/>
+      <g fill="none" stroke="#60a5fa" stroke-width="3" stroke-linecap="round">
+        <path d="M154 200 q13 9 26 0 q13 9 26 0"/>
+        <path d="M148 220 q16 10 32 0 q16 10 32 0"/>
+        <path d="M152 240 q14 9 28 0 q14 9 28 0"/>
+        <path d="M162 258 q9 7 18 0 q9 7 18 0"/>
+      </g>
+      <circle cx="146" cy="136" r="34" fill="#dbeafe"/>
+      <circle cx="214" cy="136" r="34" fill="#dbeafe"/>
+      <circle cx="146" cy="136" r="22" fill="#58a6ff"/>
+      <circle cx="214" cy="136" r="22" fill="#58a6ff"/>
+      <circle cx="148" cy="138" r="12" fill="#0b1730"/>
+      <circle cx="212" cy="138" r="12" fill="#0b1730"/>
+      <circle cx="153" cy="132" r="4.5" fill="#ffffff"/>
+      <circle cx="217" cy="132" r="4.5" fill="#ffffff"/>
+      <g clip-path="url(#eyeL)"><rect class="lid" x="120" y="112" width="52" height="48" fill="#3b82f6"/></g>
+      <g clip-path="url(#eyeR)"><rect class="lid" x="188" y="112" width="52" height="48" fill="#3b82f6"/></g>
+      <path d="M171 154 L189 154 L180 176 Z" fill="#fbbf24"/>
+      <path d="M172 154 L188 154" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+      <path d="M96 62 L180 34 L264 62 L180 90 Z" fill="#0b1730" stroke="#58a6ff" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M142 76 V96 Q180 112 218 96 V76 Q180 92 142 76 Z" fill="#0b1730" stroke="#58a6ff" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="180" cy="62" r="4" fill="#58a6ff"/>
+      <path d="M180 62 L252 66 L252 108" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="252" cy="112" r="6" fill="#fbbf24"/>
+      <g fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round">
+        <path d="M152 284 q-2 -10 6 -14 M160 284 q0 -9 4 -13 M168 284 q3 -8 8 -10"/>
+        <path d="M192 284 q-3 -8 -8 -10 M200 284 q0 -9 -4 -13 M208 284 q2 -10 -6 -14"/>
+      </g>
+    </g>
+  </g>
+</svg>

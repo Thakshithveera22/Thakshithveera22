@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="124" viewBox="0 0 104 124" role="img" aria-label="PyTorch">
+  <title>PyTorch</title>
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14306a"/>
+      <stop offset="1" stop-color="#0a1a3d"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="102" height="122" rx="18" fill="url(#t)" stroke="#1f3b73" stroke-width="2"/>
+  <circle cx="52" cy="46" r="31" fill="#eef4ff"/>
+  <svg x="32" y="26" width="40" height="40" viewBox="0 0 128 128"><path fill="#EE4C2C" d="M100.1 38.3l-9.2 9.2c15.1 15.1 15.1 39.4 0 54.3-15.1 15.1-39.4 15.1-54.3 0-15.1-15.1-15.1-39.4 0-54.3l24-24 3.4-3.4V2L27.8 38.2C7.7 58.3 7.7 90.8 27.8 111s52.6 20.1 72.4 0c20.1-20.2 20.1-52.5-.1-72.7z"/><circle fill="#EE4C2C" transform="rotate(-88.939 82.069 29.398) scale(.99997)" cx="82.1" cy="29.4" r="6.7"/></svg>
+  <text x="52" y="103" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#e6efff">PyTorch</text>
+</svg>
