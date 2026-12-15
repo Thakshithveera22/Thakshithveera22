@@ -61,29 +61,13 @@ I am a Master's student in Computer Science at the **University of Missouri** (A
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Thakshithveera22&show_icons=true&hide_border=true&border_radius=14&bg_color=0b1730&title_color=58a6ff&text_color=dbe8ff&icon_color=58a6ff&ring_color=1f6feb&include_all_commits=true" alt="GitHub stats for Thakshithveera22" width="100%">
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thakshithveera22&layout=compact&langs_count=8&hide_border=true&border_radius=14&bg_color=0b1730&title_color=58a6ff&text_color=dbe8ff" alt="Most used languages on GitHub" width="100%">
-    </td>
-  </tr>
-</table>
+<img src="https://github-readme-stats.vercel.app/api?username=Thakshithveera22&show_icons=true&hide_border=true&border_radius=14&bg_color=0b1730&title_color=58a6ff&text_color=dbe8ff&icon_color=58a6ff&ring_color=1f6feb" alt="GitHub stats for Thakshithveera22" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thakshithveera22&layout=compact&langs_count=6&card_width=340&hide_border=true&border_radius=14&bg_color=0b1730&title_color=58a6ff&text_color=dbe8ff" alt="Most used languages on GitHub" width="49%">
 
 **Night owl streak**
 
-<table>
-  <tr>
-    <td align="center" width="32%">
-      <img src="assets/owl.svg" alt="A night owl in a graduation cap perched on a branch under the moon" width="100%">
-    </td>
-    <td align="center" width="68%">
-      <img src="https://streak-stats.demolab.com/?user=Thakshithveera22&hide_border=true&border_radius=14&background=0B1730&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=DBE8FF&dates=8FB3FF" alt="GitHub contribution streak for Thakshithveera22" width="100%">
-    </td>
-  </tr>
-</table>
+<img src="assets/owl.svg" alt="A night owl in a graduation cap perched on a branch under the moon" width="30%">
+<img src="https://streak-stats.demolab.com/?user=Thakshithveera22&hide_border=true&border_radius=14&background=0B1730&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=DBE8FF&dates=8FB3FF" alt="GitHub contribution streak for Thakshithveera22" width="68%">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Thakshithveera22&custom_title=Contribution%20Activity&bg_color=0b1730&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&title_color=58a6ff&hide_border=true" alt="Contribution activity graph for Thakshithveera22" width="100%">
 
